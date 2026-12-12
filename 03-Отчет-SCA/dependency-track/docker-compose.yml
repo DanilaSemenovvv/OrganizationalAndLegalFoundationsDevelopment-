@@ -1,0 +1,51 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: dtrack-postgres
+    environment:
+      POSTGRES_USER: dtrack
+      POSTGRES_PASSWORD: dtrack
+      POSTGRES_DB: dtrack
+    volumes:
+      - dtrack-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dtrack -d dtrack"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  apiserver:
+    image: dependencytrack/apiserver:4.13.6
+    container_name: dtrack-apiserver
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ALPINE_DATABASE_MODE: external
+      ALPINE_DATABASE_URL: jdbc:postgresql://postgres:5432/dtrack
+      ALPINE_DATABASE_DRIVER: org.postgresql.Driver
+      ALPINE_DATABASE_USERNAME: dtrack
+      ALPINE_DATABASE_PASSWORD: dtrack
+      ALPINE_CORS_ENABLED: "true"
+      ALPINE_CORS_ALLOW_ORIGIN: "*"
+    ports:
+      - "8081:8080"
+    volumes:
+      - dtrack-data:/data
+    restart: unless-stopped
+
+  frontend:
+    image: dependencytrack/frontend:4.13.6
+    container_name: dtrack-frontend
+    depends_on:
+      - apiserver
+    environment:
+      API_BASE_URL: http://localhost:8081
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+volumes:
+  dtrack-db:
+  dtrack-data:

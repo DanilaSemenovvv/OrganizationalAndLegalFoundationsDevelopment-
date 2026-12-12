@@ -21,9 +21,10 @@
     },
     "component": {
       "type": "application",
-      "bom-ref": "lab-is/github.com/JugadorProgrammer/secure-messaging-platform",
+      "bom-ref": "pkg:golang/github.com/JugadorProgrammer/secure-messaging-platform@0.1.0",
       "name": "github.com/JugadorProgrammer/secure-messaging-platform",
       "version": "0.1.0",
+      "purl": "pkg:golang/github.com/JugadorProgrammer/secure-messaging-platform@0.1.0",
       "description": "COORD — координационный сервис secure-messaging-platform (Go)",
       "properties": [
         {
@@ -33,6 +34,10 @@
         {
           "name": "GOST:attack_surface",
           "value": "yes"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "Go"
         },
         {
           "name": "GOST:security_function",
@@ -52,7 +57,7 @@
       "licenses": [
         {
           "license": {
-            "name": "MIT"
+            "id": "MIT"
           }
         }
       ],
@@ -63,11 +68,15 @@
         },
         {
           "name": "lab:gomod",
-          "value": "D:\\Dev\\DSH\\oppo-labs\\.gopath\\pkg\\mod\\cache\\download\\github.com\\go-pdf\\fpdf\\@v\\v0.9.0.mod"
+          "value": "pkg/mod/cache/download/github.com/go-pdf/fpdf/@v/v0.9.0.mod"
         },
         {
           "name": "GOST:attack_surface",
           "value": "indirect"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "Go"
         },
         {
           "name": "GOST:security_function",
@@ -93,11 +102,11 @@
       "name": "github.com/jackc/pgpassfile",
       "version": "v1.0.0",
       "purl": "pkg:golang/github.com/jackc/pgpassfile@v1.0.0",
-      "scope": "optional",
+      "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "MIT"
+            "id": "MIT"
           }
         }
       ],
@@ -108,11 +117,15 @@
         },
         {
           "name": "lab:gomod",
-          "value": "D:\\Dev\\DSH\\oppo-labs\\.gopath\\pkg\\mod\\cache\\download\\github.com\\jackc\\pgpassfile\\@v\\v1.0.0.mod"
+          "value": "pkg/mod/cache/download/github.com/jackc/pgpassfile/@v/v1.0.0.mod"
         },
         {
           "name": "GOST:attack_surface",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "Go"
         },
         {
           "name": "GOST:security_function",
@@ -138,11 +151,11 @@
       "name": "github.com/jackc/pgservicefile",
       "version": "v0.0.0-20240606120523-5a60cdf6a761",
       "purl": "pkg:golang/github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
-      "scope": "optional",
+      "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "MIT"
+            "id": "MIT"
           }
         }
       ],
@@ -153,11 +166,15 @@
         },
         {
           "name": "lab:gomod",
-          "value": "D:\\Dev\\DSH\\oppo-labs\\.gopath\\pkg\\mod\\cache\\download\\github.com\\jackc\\pgservicefile\\@v\\v0.0.0-20240606120523-5a60cdf6a761.mod"
+          "value": "pkg/mod/cache/download/github.com/jackc/pgservicefile/@v/v0.0.0-20240606120523-5a60cdf6a761.mod"
         },
         {
           "name": "GOST:attack_surface",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "Go"
         },
         {
           "name": "GOST:security_function",
@@ -187,7 +204,7 @@
       "licenses": [
         {
           "license": {
-            "name": "MIT"
+            "id": "MIT"
           }
         }
       ],
@@ -198,11 +215,15 @@
         },
         {
           "name": "lab:gomod",
-          "value": "D:\\Dev\\DSH\\oppo-labs\\.gopath\\pkg\\mod\\cache\\download\\github.com\\jackc\\pgx\\v5\\@v\\v5.7.5.mod"
+          "value": "pkg/mod/cache/download/github.com/jackc/pgx/v5/@v/v5.7.5.mod"
         },
         {
           "name": "GOST:attack_surface",
           "value": "indirect"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "Go"
         },
         {
           "name": "GOST:security_function",
@@ -228,11 +249,11 @@
       "name": "github.com/jackc/puddle/v2",
       "version": "v2.2.2",
       "purl": "pkg:golang/github.com/jackc/puddle/v2@v2.2.2",
-      "scope": "optional",
+      "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "MIT"
+            "id": "MIT"
           }
         }
       ],
@@ -243,11 +264,15 @@
         },
         {
           "name": "lab:gomod",
-          "value": "D:\\Dev\\DSH\\oppo-labs\\.gopath\\pkg\\mod\\cache\\download\\github.com\\jackc\\puddle\\v2\\@v\\v2.2.2.mod"
+          "value": "pkg/mod/cache/download/github.com/jackc/puddle/v2/@v/v2.2.2.mod"
         },
         {
           "name": "GOST:attack_surface",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "Go"
         },
         {
           "name": "GOST:security_function",
@@ -273,11 +298,11 @@
       "name": "golang.org/x/crypto",
       "version": "v0.37.0",
       "purl": "pkg:golang/golang.org/x/crypto@v0.37.0",
-      "scope": "optional",
+      "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "BSD-3-Clause"
+            "id": "BSD-3-Clause"
           }
         }
       ],
@@ -288,11 +313,15 @@
         },
         {
           "name": "lab:gomod",
-          "value": "D:\\Dev\\DSH\\oppo-labs\\.gopath\\pkg\\mod\\cache\\download\\golang.org\\x\\crypto\\@v\\v0.37.0.mod"
+          "value": "pkg/mod/cache/download/golang.org/x/crypto/@v/v0.37.0.mod"
         },
         {
           "name": "GOST:attack_surface",
           "value": "indirect"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "Go"
         },
         {
           "name": "GOST:security_function",
@@ -318,11 +347,11 @@
       "name": "golang.org/x/sync",
       "version": "v0.13.0",
       "purl": "pkg:golang/golang.org/x/sync@v0.13.0",
-      "scope": "optional",
+      "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "BSD-3-Clause"
+            "id": "BSD-3-Clause"
           }
         }
       ],
@@ -333,11 +362,15 @@
         },
         {
           "name": "lab:gomod",
-          "value": "D:\\Dev\\DSH\\oppo-labs\\.gopath\\pkg\\mod\\cache\\download\\golang.org\\x\\sync\\@v\\v0.13.0.mod"
+          "value": "pkg/mod/cache/download/golang.org/x/sync/@v/v0.13.0.mod"
         },
         {
           "name": "GOST:attack_surface",
           "value": "no"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "Go"
         },
         {
           "name": "GOST:security_function",
@@ -363,11 +396,11 @@
       "name": "golang.org/x/text",
       "version": "v0.24.0",
       "purl": "pkg:golang/golang.org/x/text@v0.24.0",
-      "scope": "optional",
+      "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "BSD-3-Clause"
+            "id": "BSD-3-Clause"
           }
         }
       ],
@@ -378,11 +411,15 @@
         },
         {
           "name": "lab:gomod",
-          "value": "D:\\Dev\\DSH\\oppo-labs\\.gopath\\pkg\\mod\\cache\\download\\golang.org\\x\\text\\@v\\v0.24.0.mod"
+          "value": "pkg/mod/cache/download/golang.org/x/text/@v/v0.24.0.mod"
         },
         {
           "name": "GOST:attack_surface",
           "value": "indirect"
+        },
+        {
+          "name": "GOST:source_langs",
+          "value": "Go"
         },
         {
           "name": "GOST:security_function",
@@ -405,7 +442,7 @@
   ],
   "dependencies": [
     {
-      "ref": "lab-is/github.com/JugadorProgrammer/secure-messaging-platform",
+      "ref": "pkg:golang/github.com/JugadorProgrammer/secure-messaging-platform@0.1.0",
       "dependsOn": [
         "pkg:golang/github.com/go-pdf/fpdf@v0.9.0",
         "pkg:golang/github.com/jackc/pgx/v5@v5.7.5"
@@ -425,11 +462,20 @@
     },
     {
       "ref": "pkg:golang/github.com/jackc/pgx/v5@v5.7.5",
-      "dependsOn": []
+      "dependsOn": [
+        "pkg:golang/github.com/jackc/pgpassfile@v1.0.0",
+        "pkg:golang/github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+        "pkg:golang/github.com/jackc/puddle/v2@v2.2.2",
+        "pkg:golang/golang.org/x/crypto@v0.37.0",
+        "pkg:golang/golang.org/x/sync@v0.13.0",
+        "pkg:golang/golang.org/x/text@v0.24.0"
+      ]
     },
     {
       "ref": "pkg:golang/github.com/jackc/puddle/v2@v2.2.2",
-      "dependsOn": []
+      "dependsOn": [
+        "pkg:golang/golang.org/x/sync@v0.13.0"
+      ]
     },
     {
       "ref": "pkg:golang/golang.org/x/crypto@v0.37.0",
